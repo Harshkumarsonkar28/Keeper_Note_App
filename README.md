@@ -33,9 +33,14 @@ Click Delete to remove it permanently.
 Click Copy to copy the note's content to the clipboard.
 The text will highlight  to confirm.
 
+## Live Demo
+
+[Click Here to view Project](https://keeper-note-app1.netlify.app/)
+
 ## Challenges & Solutions
 
 **1.Clipboard Copy & Highlight** = Used navigator.clipboard.writeText with document.createRange() and window.getSelection() to programmatically highlight copied content.
+
 **2.Node Version Error (Vite requires Node 20+)** = Upgraded Node.js from 18 → 20 using official installer (nvm/Windows MSI).
 
 ## Installation & Setup
